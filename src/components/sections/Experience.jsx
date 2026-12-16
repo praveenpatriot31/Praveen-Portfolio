@@ -122,7 +122,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="w-full border-b border-white/[0.06] bg-[#050505] px-6 py-24 text-white md:px-12 lg:px-24 lg:py-32"
+      className="w-full border-b border-white/[0.06] bg-[#02110c] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-28"
       aria-labelledby="experience-title"
     >
       <div className="mx-auto max-w-[1400px]">
@@ -139,10 +139,10 @@ export default function Experience() {
               className="max-w-4xl text-4xl font-black uppercase leading-[0.95] tracking-[-0.045em] sm:text-5xl lg:text-7xl"
             >
               A multidisciplinary
-              <span className="text-zinc-500"> creative track record.</span>
+              <span className="text-[#f3ebd6]/45"> creative track record.</span>
             </h2>
           </div>
-          <p className="max-w-md text-sm leading-7 text-zinc-400 lg:col-span-4 lg:justify-self-end">
+          <p className="max-w-md text-sm leading-7 text-[#f3ebd6]/50 lg:col-span-4 lg:justify-self-end">
             5+ years across art direction, brand communication, graphic design, motion graphics, video production and AI-assisted creative workflows.
           </p>
         </header>
@@ -162,7 +162,7 @@ export default function Experience() {
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-400">
                       {item.period}
                     </p>
-                    <p className="mt-2 text-xs leading-5 text-zinc-600">
+                    <p className="mt-2 text-xs leading-5 text-[#f3ebd6]/35">
                       {item.location}
                     </p>
                   </div>
@@ -172,7 +172,7 @@ export default function Experience() {
               <div className="lg:col-span-9">
                 <div className="flex flex-col gap-4 border-b border-white/[0.08] pb-6 sm:flex-row sm:items-start sm:justify-between">
                   <div>
-                    <h3 className="text-xl font-black uppercase leading-tight tracking-[-0.025em] text-white sm:text-2xl">
+                    <h3 className="text-xl font-black uppercase leading-tight tracking-[-0.025em] text-[#f3ebd6] sm:text-2xl">
                       {item.role}
                     </h3>
                     <p className="mt-2 text-sm font-medium uppercase tracking-[0.12em] text-zinc-500">
@@ -184,7 +184,7 @@ export default function Experience() {
                   </span>
                 </div>
 
-                <p className="max-w-3xl pt-6 text-sm leading-7 text-zinc-300 sm:text-base">
+                <p className="max-w-3xl pt-6 text-sm leading-7 text-[#f3ebd6]/70 sm:text-base">
                   {item.summary}
                 </p>
 
