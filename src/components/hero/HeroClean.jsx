@@ -29,10 +29,13 @@ export default function HeroClean() {
           <a href="#contact" className="rounded-full border border-[#d9b66e]/80 px-4 py-2 text-xs text-[#f3ebd6] lg:hidden">Collaborate <ArrowUpRight size={13} className="ml-1 inline"/></a>
         </header>
 
-        <div className="pointer-events-none absolute inset-x-0 top-[8%] bottom-[3%] z-0 flex items-center justify-center">
-          <motion.img src="/images/hero.jpeg" alt="" aria-hidden="true" initial={reduce?false:{opacity:0,scale:1.04,y:12}} animate={{opacity:1,scale:1,y:0}} transition={{duration:1.2,ease:[.22,1,.36,1]}} className="h-full w-full object-contain object-center opacity-[.94] [mask-image:linear-gradient(to_bottom,black_72%,transparent_100%)]"/>
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,#02110c_0%,transparent_28%,transparent_70%,#02110c_100%)]"/>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_46%,transparent_22%,rgba(2,17,12,.28)_72%,#02110c_100%)]"/>
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_51%_42%,rgba(26,66,47,.58),transparent_38%),radial-gradient(ellipse_at_50%_100%,rgba(26,66,47,.36),transparent_48%)]"/>
+          <div className="absolute -top-[18%] left-[23%] h-[120%] w-[12%] -rotate-[8deg] bg-gradient-to-b from-[#a8b99c]/[.02] via-[#1a422f]/[.38] to-transparent blur-2xl"/>
+          <div className="absolute -top-[16%] left-[47%] h-[125%] w-[10%] rotate-[7deg] bg-gradient-to-b from-[#a8b99c]/[.04] via-[#1a422f]/[.48] to-transparent blur-2xl"/>
+          <div className="absolute -top-[20%] right-[20%] h-[125%] w-[13%] rotate-[11deg] bg-gradient-to-b from-[#a8b99c]/[.03] via-[#1a422f]/[.34] to-transparent blur-2xl"/>
+          <div className="absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-[#010805] via-[#02110c]/70 to-transparent"/>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,transparent_5%,rgba(2,17,12,.12)_52%,#010805_100%)]"/>
         </div>
 
         <div className="relative z-10 grid flex-1 grid-cols-1 items-start pt-20 sm:pt-24 lg:grid-cols-[.9fr_1.1fr] lg:pt-[5.5vh]">
