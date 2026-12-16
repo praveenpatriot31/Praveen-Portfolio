@@ -180,7 +180,7 @@ export default function Experience() {
                     </p>
                   </div>
                   <span className="hidden text-[10px] font-semibold uppercase tracking-[0.2em] text-zinc-600 sm:block">
-                    {item.id} / 06
+                    {item.id} / 07
                   </span>
                 </div>
 
