@@ -15,7 +15,7 @@ const contact = [
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-[#050505]">
-      <div className="absolute left-1/2 top-0 h-[350px] w-[350px] -translate-x-1/2 rounded-full bg-red-600/10 blur-[150px]" aria-hidden="true" />
+      <div className="absolute left-1/2 top-0 h-[350px] w-[350px] -translate-x-1/2 rounded-full bg-[#1a422f]/30 blur-[150px]" aria-hidden="true" />
 
       <div className="relative mx-auto flex max-w-7xl flex-col gap-12 px-6 py-16 lg:flex-row lg:justify-between lg:gap-16">
         <div className="max-w-md">
@@ -35,8 +35,7 @@ export default function Footer() {
             transition={{ delay: 0.15 }}
             className="mt-5 leading-7 text-zinc-400"
           >
-            Creative Visual Designer working across brand, motion, video,
-            VFX compositing and AI-assisted creative production.
+            Art Director and Creative Visual Designer working across OTT branding, film-awards campaigns, movie promotions, motion, video and VFX.
           </motion.p>
         </div>
 
@@ -49,7 +48,7 @@ export default function Footer() {
               <a
                 key={link.title}
                 href={link.href}
-                className="block text-zinc-400 transition-colors hover:text-red-500 focus-visible:outline-none focus-visible:text-red-500"
+                className="block text-zinc-400 transition-colors hover:text-[#f3ebd6] focus-visible:outline-none focus-visible:text-red-500"
               >
                 {link.title}
               </a>
@@ -66,7 +65,7 @@ export default function Footer() {
               <a
                 key={item.title}
                 href={item.href}
-                className="block text-zinc-400 transition-colors hover:text-red-500 focus-visible:outline-none focus-visible:text-red-500"
+                className="block text-zinc-400 transition-colors hover:text-[#f3ebd6] focus-visible:outline-none focus-visible:text-red-500"
               >
                 {item.title}
               </a>
