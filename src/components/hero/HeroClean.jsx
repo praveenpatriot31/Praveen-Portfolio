@@ -12,11 +12,16 @@ export default function HeroClean() {
       <div className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_50%_45%,rgba(26,66,47,.7),transparent_52%),linear-gradient(115deg,#010805_0%,#02110c_48%,#010805_100%)]"/>
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(168,185,156,.16),transparent_42%),linear-gradient(90deg,rgba(2,17,12,.92)_0%,rgba(2,17,12,.28)_38%,rgba(2,17,12,.12)_60%,rgba(2,17,12,.92)_100%)]"/>
       <div className="absolute inset-x-0 bottom-0 -z-0 h-[38%] bg-gradient-to-t from-[#02110c] via-[#02110c]/55 to-transparent"/>
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+        <img src="/images/emerald-velvet-bg.webp" alt="" className="absolute inset-0 h-full w-full object-cover object-center"/>
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(1,8,5,.42),rgba(2,17,12,.08)_48%,rgba(1,8,5,.35))]"/>
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(1,8,5,.16),transparent_45%,rgba(1,8,5,.45))]"/>
+      </div>
       <div className="pointer-events-none absolute -left-40 top-[38%] -z-10 h-[32rem] w-[32rem] rounded-full bg-[#1a422f]/35 blur-[120px]"/>
       <div className="pointer-events-none absolute -right-40 top-[8%] -z-10 h-[34rem] w-[34rem] rounded-full bg-[#1a422f]/35 blur-[130px]"/>
       <div className="absolute inset-0 -z-10 opacity-[.10]" style={{backgroundImage:"linear-gradient(rgba(243,235,214,.16) 1px, transparent 1px),linear-gradient(90deg,rgba(243,235,214,.12) 1px,transparent 1px)",backgroundSize:"110px 110px"}}/>
 
-      <div className="relative z-20 mx-auto flex h-full max-w-[1800px] flex-col px-6 pb-8 pt-6 sm:px-10 lg:px-[4.5vw]">
+      <div className="relative z-20 mx-auto flex h-full w-full flex-col px-6 pb-8 pt-6 sm:px-10 lg:px-[4.5vw]">
         <header className="relative z-30 flex items-center justify-between">
           <a href="#top" className="group flex items-center gap-3" aria-label="Praveen S. Portfolio home">
             <span className="font-serif text-[3.4rem] leading-none text-[#d9b66e] drop-shadow-[0_0_18px_rgba(217,182,110,.22)]">P</span>
@@ -28,12 +33,6 @@ export default function HeroClean() {
           </nav>
           <a href="#contact" className="rounded-full border border-[#d9b66e]/80 px-4 py-2 text-xs text-[#f3ebd6] lg:hidden">Collaborate <ArrowUpRight size={13} className="ml-1 inline"/></a>
         </header>
-
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-          <img src="/images/emerald-velvet-bg.webp" alt="" className="absolute inset-0 h-full w-full object-cover object-center"/>
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(1,8,5,.42),rgba(2,17,12,.08)_48%,rgba(1,8,5,.35))]"/>
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(1,8,5,.16),transparent_45%,rgba(1,8,5,.45))]"/>
-        </div>
 
         <div className="relative z-10 grid flex-1 grid-cols-1 items-start pt-20 sm:pt-24 lg:grid-cols-[.9fr_1.1fr] lg:pt-[5.5vh]">
           <motion.div variants={fade} initial="hidden" animate="show" className="max-w-[350px]">
