@@ -30,12 +30,9 @@ export default function HeroClean() {
         </header>
 
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_51%_42%,rgba(26,66,47,.58),transparent_38%),radial-gradient(ellipse_at_50%_100%,rgba(26,66,47,.36),transparent_48%)]"/>
-          <div className="absolute -top-[18%] left-[23%] h-[120%] w-[12%] -rotate-[8deg] bg-gradient-to-b from-[#a8b99c]/[.02] via-[#1a422f]/[.38] to-transparent blur-2xl"/>
-          <div className="absolute -top-[16%] left-[47%] h-[125%] w-[10%] rotate-[7deg] bg-gradient-to-b from-[#a8b99c]/[.04] via-[#1a422f]/[.48] to-transparent blur-2xl"/>
-          <div className="absolute -top-[20%] right-[20%] h-[125%] w-[13%] rotate-[11deg] bg-gradient-to-b from-[#a8b99c]/[.03] via-[#1a422f]/[.34] to-transparent blur-2xl"/>
-          <div className="absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-[#010805] via-[#02110c]/70 to-transparent"/>
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,transparent_5%,rgba(2,17,12,.12)_52%,#010805_100%)]"/>
+          <img src="/images/emerald-velvet-bg.webp" alt="" className="absolute inset-0 h-full w-full object-cover object-center"/>
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(1,8,5,.42),rgba(2,17,12,.08)_48%,rgba(1,8,5,.35))]"/>
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(1,8,5,.16),transparent_45%,rgba(1,8,5,.45))]"/>
         </div>
 
         <div className="relative z-10 grid flex-1 grid-cols-1 items-start pt-20 sm:pt-24 lg:grid-cols-[.9fr_1.1fr] lg:pt-[5.5vh]">
