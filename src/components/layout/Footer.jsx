@@ -1,85 +1,22 @@
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
-const links = [
-  { title: "Home", href: "#top" },
-  { title: "Selected Work", href: "#work" },
-  { title: "Experience", href: "#experience" },
-  { title: "Contact", href: "#contact" },
-];
-
-const contact = [
-  { title: "Email", href: "mailto:praveenpatriot31@gmail.com" },
-  { title: "Phone", href: "tel:+919663227511" },
-];
+const links=[{title:"Home",href:"#top"},{title:"Selected Work",href:"#work"},{title:"Experience",href:"#experience"},{title:"Contact",href:"#contact"}];
+const contact=[{title:"Email",href:"mailto:praveenpatriot31@gmail.com"},{title:"Phone",href:"tel:+919663227511"}];
 
 export default function Footer() {
+  const reduce=useReducedMotion();
   return (
-    <footer className="relative overflow-hidden border-t border-white/10 bg-[#050505]">
-      <div className="absolute left-1/2 top-0 h-[350px] w-[350px] -translate-x-1/2 rounded-full bg-[#1a422f]/30 blur-[150px]" aria-hidden="true" />
-
-      <div className="relative mx-auto flex max-w-7xl flex-col gap-12 px-6 py-16 lg:flex-row lg:justify-between lg:gap-16">
+    <footer className="relative overflow-hidden border-t border-[#f3ebd6]/10 bg-[#02110c] text-[#f3ebd6]">
+      <div className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[320px] -translate-x-1/2 rounded-full bg-[#1a422f]/35 blur-[130px]" aria-hidden="true"/>
+      <div className="relative mx-auto flex max-w-7xl flex-col gap-12 px-5 py-16 sm:px-8 md:px-12 lg:flex-row lg:justify-between lg:gap-16 lg:px-16">
         <div className="max-w-md">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-4xl font-black tracking-[6px]"
-          >
-            PRAVEEN
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.15 }}
-            className="mt-5 leading-7 text-zinc-400"
-          >
-            Art Director and Creative Visual Designer working across OTT branding, film-awards campaigns, movie promotions, motion, video and VFX.
-          </motion.p>
+          <motion.h2 initial={reduce?false:{opacity:0,y:18}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.5}} transition={{duration:.7,ease:[.22,1,.36,1]}} className="text-4xl font-semibold tracking-[-.055em]">PRAVEEN S.</motion.h2>
+          <p className="mt-5 text-sm leading-7 text-[#f3ebd6]/50">Art Director & Creative Visual Designer. Design / Motion / VFX / Visual storytelling.</p>
         </div>
-
-        <div>
-          <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-white">
-            Navigation
-          </h3>
-          <div className="space-y-3">
-            {links.map((link) => (
-              <a
-                key={link.title}
-                href={link.href}
-                className="block text-zinc-400 transition-colors hover:text-[#f3ebd6] focus-visible:outline-none focus-visible:text-red-500"
-              >
-                {link.title}
-              </a>
-            ))}
-          </div>
-        </div>
-
-        <div>
-          <h3 className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-white">
-            Contact
-          </h3>
-          <div className="space-y-3">
-            {contact.map((item) => (
-              <a
-                key={item.title}
-                href={item.href}
-                className="block text-zinc-400 transition-colors hover:text-[#f3ebd6] focus-visible:outline-none focus-visible:text-red-500"
-              >
-                {item.title}
-              </a>
-            ))}
-          </div>
-        </div>
+        <div><h3 className="mb-5 text-[10px] font-semibold uppercase tracking-[.22em] text-[#a8b99c]">Explore</h3><div className="space-y-3">{links.map(link=><a key={link.title} href={link.href} className="block text-sm text-[#f3ebd6]/55 transition-colors hover:text-[#f3ebd6]">{link.title}</a>)}</div></div>
+        <div><h3 className="mb-5 text-[10px] font-semibold uppercase tracking-[.22em] text-[#a8b99c]">Connect</h3><div className="space-y-3">{contact.map(item=><a key={item.title} href={item.href} className="block text-sm text-[#f3ebd6]/55 transition-colors hover:text-[#f3ebd6]">{item.title}</a>)}</div></div>
       </div>
-
-      <div className="mx-auto max-w-7xl border-t border-white/10 px-6 py-6">
-        <div className="flex flex-col items-center justify-between gap-3 text-sm text-zinc-500 md:flex-row">
-          <p>© {new Date().getFullYear()} Praveen. All rights reserved.</p>
-          <p>React • Vite • Tailwind CSS • Framer Motion</p>
-        </div>
-      </div>
+      <div className="mx-auto max-w-7xl border-t border-[#f3ebd6]/10 px-5 py-6 text-xs text-[#f3ebd6]/35 sm:px-8 md:px-12 lg:px-16"><div className="flex flex-col justify-between gap-3 sm:flex-row"><p>© {new Date().getFullYear()} Praveen S. All rights reserved.</p><p>Designed with intent · Built with care.</p></div></div>
     </footer>
   );
 }
