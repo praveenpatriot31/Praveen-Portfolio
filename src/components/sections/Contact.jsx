@@ -5,7 +5,7 @@ const CV_PATH = "https://d2ol7oe51mr4n9.cloudfront.net/user_37s6zTAV81uzkNV1i8wZ
 
 export default function ContactChannels() {
   return (
-    <section id="contact" className="w-full border-b border-[#f3ebd6]/10 bg-[#06140d] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-32" aria-labelledby="contact-title">
+    <section id="contact" className="w-full border-b border-[#f3ebd6]/10 bg-[radial-gradient(ellipse_at_72%_18%,rgba(168,185,156,.28),transparent_35%),radial-gradient(ellipse_at_10%_100%,rgba(26,66,47,.7),transparent_40%),linear-gradient(135deg,#02110c,#0b2418_58%,#02110c)] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-32" aria-labelledby="contact-title">
       <div className="mx-auto max-w-[1400px]">
         <header className="mb-12"><p className="text-[10px] font-semibold uppercase tracking-[.26em] text-[#a8b99c]">Contact / New work</p></header>
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-16">
