@@ -29,7 +29,7 @@ function Loading() {
 
 export default function App() {
   return (
-    <div className="overflow-x-hidden bg-black text-white">
+    <div className="overflow-x-hidden bg-[#02110c] text-[#f3ebd6]">
       <a href="#main-content" className="sr-only fixed left-4 top-4 z-[10000] rounded bg-white px-4 py-3 text-sm font-semibold text-black focus:not-sr-only">
         Skip to content
       </a>
