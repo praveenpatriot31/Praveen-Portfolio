@@ -10,10 +10,10 @@ const PROJECTS = [
 ];
 
 function ProjectVisual({project}) {
-  if(project.image) return <div className="relative aspect-[16/10] overflow-hidden bg-[#07170f]"><img src={project.image} alt="" className="h-full w-full object-cover opacity-80 transition-transform duration-700 ease-out group-hover:scale-[1.035]" loading="lazy"/><div className="absolute inset-0 bg-gradient-to-t from-[#02110c]/80 via-transparent to-transparent"/></div>;
+  if(project.image) return <div className="relative aspect-[16/10] overflow-hidden bg-[radial-gradient(ellipse_at_70%_20%,rgba(168,185,156,.28),transparent_38%),linear-gradient(135deg,#1a422f,#07170f_65%,#02110c)]"><img src={project.image} alt="" className="h-full w-full object-cover opacity-80 transition-transform duration-700 ease-out group-hover:scale-[1.035]" loading="lazy"/><div className="absolute inset-0 bg-gradient-to-tr from-[#02110c]/85 via-transparent to-[#a8b99c]/15"/><div className="absolute -right-10 top-1/3 h-48 w-48 rounded-full bg-[#a8b99c]/20 blur-[65px]"/></div>;
   const isPaint=project.id==="02";
-  return <div className={`relative aspect-[16/10] overflow-hidden ${isPaint?"bg-[#f3ebd6] text-[#02110c]":"bg-[#07170f] text-[#f3ebd6]"}`}>
-    <div className={`absolute -right-12 -top-16 h-[85%] aspect-square rounded-full border ${isPaint?"border-[#02110c]/15":"border-[#a8b99c]/20"}`}/>
+  return <div className={`relative aspect-[16/10] overflow-hidden ${isPaint?"bg-[radial-gradient(ellipse_at_80%_20%,rgba(168,185,156,.7),transparent_42%),linear-gradient(135deg,#f3ebd6,#dce6d8)] text-[#02110c]":"bg-[radial-gradient(ellipse_at_78%_18%,rgba(168,185,156,.3),transparent_38%),linear-gradient(135deg,#1a422f,#07170f_62%,#02110c)] text-[#f3ebd6]"}`}>
+    <div className={`absolute -right-12 -top-16 h-[85%] aspect-square rounded-full border shadow-[0_0_90px_rgba(168,185,156,.16)] ${isPaint?"border-[#02110c]/15":"border-[#a8b99c]/20"}`}/>
     <div className={`absolute right-[12%] top-[12%] h-[55%] aspect-square rounded-full border-[24px] ${isPaint?"border-[#1a422f]/15":"border-[#1a422f]/60"}`}/>
     <div className="absolute bottom-6 left-6 sm:bottom-9 sm:left-9"><p className={`text-[9px] uppercase tracking-[.24em] ${isPaint?"text-[#1a422f]":"text-[#a8b99c]"}`}>Project / {project.id}</p><p className="mt-5 text-[clamp(2.5rem,6vw,5.8rem)] font-semibold uppercase leading-[.82] tracking-[-.075em]">{isPaint?<>PAINT-O<br/>PAINTS.</>:<>MANI<br/>SPORTS.</>}</p></div>
   </div>;
