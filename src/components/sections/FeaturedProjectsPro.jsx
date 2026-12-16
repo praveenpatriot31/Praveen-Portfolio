@@ -151,10 +151,10 @@ export default function FeaturedProjectsPro() {
           <div>
             <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-[#f3ebd6]/60">Portfolio / Selected Work</p>
             <h2 id="selected-work-title" className="max-w-4xl text-5xl font-black uppercase leading-[0.86] tracking-[-0.06em] sm:text-6xl lg:text-7xl">
-              Work that<br className="hidden sm:block" /> makes a mark<span className="text-zinc-500">.</span>
+              Work that<br className="hidden sm:block" /> makes a mark<span className="text-[#f3ebd6]/55">.</span>
             </h2>
           </div>
-          <p className="max-w-md text-sm leading-6 text-zinc-400 sm:text-base sm:leading-7">
+          <p className="max-w-md text-sm leading-6 text-[#f3ebd6]/65 sm:text-base sm:leading-7">
             A selection of art direction, OTT campaigns, film-awards creative, brand communication, retail design and cinematic post-production.
           </p>
         </header>
@@ -181,9 +181,9 @@ export default function FeaturedProjectsPro() {
               </div>
               <div className="flex flex-col gap-3 px-2 pb-2 pt-4 sm:gap-4 sm:px-3 sm:pb-3 sm:pt-5 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
                 <div>
-                  <p className="text-[10px] font-semibold uppercase leading-5 tracking-[0.16em] text-[#1a422f]">{project.category}</p>
+                  <p className="text-[10px] font-semibold uppercase leading-5 tracking-[0.16em] text-[#6b927b]">{project.category}</p>
                   <h3 className="mt-2 text-lg font-bold tracking-[-0.035em] transition-colors duration-300 group-hover:text-white sm:text-xl lg:text-2xl">{project.title}</h3>
-                  <p className="mt-2 max-w-xl text-xs leading-5 text-zinc-400 sm:text-sm sm:leading-6">{project.description}</p>
+                  <p className="mt-2 max-w-xl text-xs leading-5 text-[#f3ebd6]/65 sm:text-sm sm:leading-6">{project.description}</p>
                 </div>
                 <span className="inline-flex shrink-0 items-center gap-2 pb-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white/65 transition-colors group-hover:text-white">
                   {project.linkLabel} <ArrowDownRight size={14} aria-hidden="true" />
@@ -193,9 +193,9 @@ export default function FeaturedProjectsPro() {
           ))}
         </div>
 
-        <div className="mt-6 flex flex-col gap-2 border-t border-white/10 pt-5 text-xs leading-6 text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-6 flex flex-col gap-2 border-t border-white/10 pt-5 text-xs leading-6 text-[#f3ebd6]/55 sm:flex-row sm:items-center sm:justify-between">
           <span>Four featured projects across OTT, film campaigns, brand communication and VFX.</span>
-          <span className="text-zinc-600">Explore each discipline below for supporting project material.</span>
+          <span className="text-[#f3ebd6]/40">Explore each discipline below for supporting project material.</span>
         </div>
       </div>
     </section>
