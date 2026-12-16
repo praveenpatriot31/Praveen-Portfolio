@@ -18,7 +18,7 @@ function CampaignArtwork({ name, groupId, index }) {
   const tone = (artwork[groupId] || artwork.branding)[index % 3];
   const short = name.replace(/ — /g," / ").split(/\s+/).slice(0,4).join(" ");
   return (
-    <div className="relative mb-5 flex aspect-[5/3] w-full items-end overflow-hidden rounded-[3px] border border-[#f3ebd6]/10 p-5 sm:p-7" style={{background: `radial-gradient(ellipse at 78% 18%, rgba(168,185,156,.3), transparent 34%), linear-gradient(135deg, ${tone}, #06140d 85%)`}} role="img" aria-label={`Typographic index artwork for ${name}`}>
+    <div className="relative mb-5 flex aspect-[5/3] w-full items-end overflow-hidden rounded-[3px] border border-[#a8b99c]/20 p-5 sm:p-7" style={{background: `radial-gradient(ellipse at 78% 18%, rgba(168,185,156,.3), transparent 34%), linear-gradient(135deg, ${tone}, #06140d 85%)`}} role="img" aria-label={`Typographic index artwork for ${name}`}>
       <div aria-hidden="true" className="absolute -right-10 -top-12 h-48 w-48 rounded-full border border-[#f3ebd6]/20 sm:h-64 sm:w-64" />
       <div aria-hidden="true" className="absolute right-7 top-7 h-28 w-28 rounded-full border border-[#a8b99c]/30 sm:right-10 sm:top-10 sm:h-40 sm:w-40" />
       <div className="relative z-10">
@@ -60,7 +60,7 @@ function CategorySection({ group }) {
 
 export default function WorkCategories() {
   return (
-    <section id="work-categories" className="bg-[#02110c] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-16 xl:px-20" aria-labelledby="work-categories-title">
+    <section id="work-categories" className="bg-[radial-gradient(ellipse_at_90%_8%,rgba(168,185,156,.16),transparent_32%),linear-gradient(145deg,#02110c,#0b2418_58%,#02110c)] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-16 xl:px-20" aria-labelledby="work-categories-title">
       <div className="mx-auto max-w-[1440px]">
         <header className="mb-10 border-b border-[#f3ebd6]/15 pb-8">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[.26em] text-[#a8b99c]">Browse by discipline</p>
