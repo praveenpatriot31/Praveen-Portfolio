@@ -2,24 +2,24 @@ import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Download } from "lucide-react";
 
-const stats = [
-  ["5+", "Years experience"],
-  ["100+", "Projects"],
-  ["30+", "Brands supported"],
+const credentials = [
+  ["OTT BRANDING", "Platform campaigns & visual communication"],
+  ["FILM AWARDS", "Event identity & promotional creative"],
+  ["8 MOVIE CAMPAIGNS", "Digital promotions & motion assets"],
 ];
 
 const focusAreas = [
-  ["01", "Brand", "Visual identity & communication"],
-  ["02", "Motion", "Animation & video"],
-  ["03", "VFX", "Compositing & post-production"],
-  ["04", "AI", "Assisted creative workflows"],
+  ["01", "Art Direction", "Visual systems & campaign direction"],
+  ["02", "OTT & Film", "Platform identity & film promotions"],
+  ["03", "Motion", "Animation, edits & promotional AV"],
+  ["04", "VFX + AI", "Compositing & assisted workflows"],
 ];
 
 export default function HeroClean() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#02110c] text-white">
+    <section className="relative min-h-screen overflow-hidden bg-[#02110c] text-[#f3ebd6]">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_76%_38%,rgba(26,66,47,.42),transparent_32%),radial-gradient(circle_at_12%_84%,rgba(255,255,255,.04),transparent_28%)]" />
       <div className="pointer-events-none absolute inset-0 opacity-[0.04] bg-[linear-gradient(rgba(255,255,255,.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.5)_1px,transparent_1px)] bg-[size:72px_72px]" />
 
@@ -61,11 +61,11 @@ export default function HeroClean() {
               <span className="text-[#1a422f]">VISUALS</span><br />
               THAT MOVE.
             </h1>
-            <p className="mt-7 max-w-xl text-[14px] leading-6 text-white/60 sm:mt-8 sm:text-lg sm:leading-7">
-              Art Director and Creative Visual Designer shaping AVR CINEMAX OTT, AVR CINEMAX FILM AWARDS and movie digital promotions — across visual identity, campaign design, motion and video.
+            <p className="mt-7 max-w-xl text-[14px] leading-6 text-[#f3ebd6]/75 sm:mt-8 sm:text-lg sm:leading-7">
+              Art Director and Creative Visual Designer at AVR CINEMAX. I lead visual communication for the OTT platform, AVR CINEMAX FILM AWARDS 2027 and eight movie digital-promotion campaigns — from campaign design to motion and video.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row">
-              <a href="#work" className="touch-manipulation inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-4 text-xs font-bold tracking-[.14em] text-black transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a422f] focus-visible:ring-offset-2 focus-visible:ring-offset-[#02110c] sm:w-auto sm:px-7 sm:tracking-[.18em]">
+              <a href="#work" className="touch-manipulation inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#f3ebd6] px-6 py-4 text-xs font-bold tracking-[.14em] text-[#02110c] transition hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a422f] focus-visible:ring-offset-2 focus-visible:ring-offset-[#02110c] sm:w-auto sm:px-7 sm:tracking-[.18em]">
                 VIEW SELECTED WORK <ArrowUpRight size={16} aria-hidden="true" />
               </a>
               <a href="https://d2ol7oe51mr4n9.cloudfront.net/user_37s6zTAV81uzkNV1i8wZc5DcnsQ/52dcb535-03b1-43fe-b536-5d4be7682118.pdf" target="_blank" rel="noopener noreferrer" className="touch-manipulation inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-white/15 px-6 py-4 text-xs font-bold tracking-[.14em] transition hover:border-white/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a422f] focus-visible:ring-offset-2 focus-visible:ring-offset-[#02110c] sm:w-auto sm:px-7 sm:tracking-[.18em]">
@@ -105,11 +105,14 @@ export default function HeroClean() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-3 border-t border-white/10 pt-4 sm:pt-5">
-          {stats.map(([value, label]) => (
-            <div key={label} className="min-w-0 border-r border-white/10 px-2 first:pl-0 last:border-0 sm:px-4">
-              <p className="text-xl font-black tracking-tight sm:text-3xl">{value}</p>
-              <p className="mt-1 max-w-[90px] text-[8px] uppercase leading-4 tracking-[.12em] text-white/40 sm:max-w-none sm:text-[9px] sm:tracking-[.18em]">{label}</p>
+        <div className="grid grid-cols-1 border-t border-[#f3ebd6]/15 pt-4 sm:grid-cols-3 sm:pt-5">
+          {credentials.map(([value, label], index) => (
+            <div key={value} className="flex items-start gap-3 border-b border-[#f3ebd6]/10 py-3 last:border-0 sm:border-b-0 sm:border-r sm:px-4 sm:first:pl-0 sm:last:border-0">
+              <span className="pt-1 text-[9px] font-bold tracking-[.18em] text-[#1a422f]">0{index + 1}</span>
+              <div className="min-w-0">
+                <p className="text-[10px] font-bold tracking-[.14em] text-[#f3ebd6] sm:text-[11px]">{value}</p>
+                <p className="mt-1 text-[10px] leading-4 text-[#f3ebd6]/55 sm:text-[11px]">{label}</p>
+              </div>
             </div>
           ))}
         </div>
