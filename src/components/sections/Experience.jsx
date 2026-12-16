@@ -122,7 +122,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="w-full border-b border-white/[0.06] bg-[#02110c] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-28"
+      className="w-full border-b border-white/[0.06] bg-[radial-gradient(ellipse_at_8%_15%,rgba(26,66,47,.55),transparent_38%),linear-gradient(130deg,#02110c,#0b2418_50%,#02110c)] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-28"
       aria-labelledby="experience-title"
     >
       <div className="mx-auto max-w-[1400px]">
