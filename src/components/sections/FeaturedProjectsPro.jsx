@@ -149,13 +149,13 @@ export default function FeaturedProjectsPro() {
       <div className="mx-auto max-w-[1440px]">
         <header className="mb-8 flex flex-col justify-between gap-5 border-b border-white/10 pb-6 sm:gap-7 md:flex-row md:items-end lg:mb-10 lg:pb-8">
           <div>
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-[#1a422f]">Portfolio / Selected Work</p>
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-[#f3ebd6]/60">Portfolio / Selected Work</p>
             <h2 id="selected-work-title" className="max-w-4xl text-5xl font-black uppercase leading-[0.86] tracking-[-0.06em] sm:text-6xl lg:text-7xl">
               Work that<br className="hidden sm:block" /> makes a mark<span className="text-zinc-500">.</span>
             </h2>
           </div>
           <p className="max-w-md text-sm leading-6 text-zinc-400 sm:text-base sm:leading-7">
-            Selected work across paint brand communication, retail promotions and cinematic VFX craft.
+            A selection of art direction, OTT campaigns, film-awards creative, brand communication, retail design and cinematic post-production.
           </p>
         </header>
 
@@ -194,7 +194,7 @@ export default function FeaturedProjectsPro() {
         </div>
 
         <div className="mt-6 flex flex-col gap-2 border-t border-white/10 pt-5 text-xs leading-6 text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
-          <span>Three selected projects across brand communication, retail creative and VFX.</span>
+          <span>Four featured projects across OTT, film campaigns, brand communication and VFX.</span>
           <span className="text-zinc-600">Explore each discipline below for supporting project material.</span>
         </div>
       </div>
