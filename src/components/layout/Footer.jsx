@@ -6,7 +6,7 @@ const contact=[{title:"Email",href:"mailto:praveenpatriot31@gmail.com"},{title:"
 export default function Footer() {
   const reduce=useReducedMotion();
   return (
-    <footer className="relative overflow-hidden border-t border-[#f3ebd6]/10 bg-[#02110c] text-[#f3ebd6]">
+    <footer className="relative overflow-hidden border-t border-[#f3ebd6]/10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(168,185,156,.2),transparent_40%),linear-gradient(145deg,#02110c,#0b2418_60%,#02110c)] text-[#f3ebd6]">
       <div className="pointer-events-none absolute left-1/2 top-0 h-[320px] w-[320px] -translate-x-1/2 rounded-full bg-[#1a422f]/35 blur-[130px]" aria-hidden="true"/>
       <div className="relative mx-auto flex max-w-7xl flex-col gap-12 px-5 py-16 sm:px-8 md:px-12 lg:flex-row lg:justify-between lg:gap-16 lg:px-16">
         <div className="max-w-md">
