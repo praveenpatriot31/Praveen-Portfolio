@@ -2,6 +2,23 @@ import React from "react";
 
 const EXPERIENCE = [
   {
+    id: "00",
+    company: "AVR CINEMAX",
+    role: "Art Director — OTT, Film Awards & Movie Promotions",
+    period: "2026 — PRESENT",
+    location: "Bengaluru, India",
+    summary:
+      "Art direction and creative delivery across AVR CINEMAX OTT, AVR CINEMAX FILM AWARDS 2027 and eight movie digital promotion campaigns.",
+    bullets: [
+      "Develop visual communication and promotional creatives for the AVR CINEMAX OTT platform.",
+      "Handle creative direction and campaign assets for AVR CINEMAX FILM AWARDS 2027.",
+      "Create and adapt digital promotional materials across eight movie campaigns.",
+      "Work across key art, social media creatives, motion graphics, video edits and promotional AVs.",
+      "Maintain visual consistency across platform, event and film-promotion touchpoints."
+    ],
+    tags: ["Art Direction", "OTT Branding", "Film Awards", "Movie Promotions", "Motion & Video"]
+  },
+  {
     id: "01",
     company: "WHOOSH SINGAPORE PTE. LTD.",
     role: "Art Director — Project-Based",
@@ -112,8 +129,8 @@ export default function Experience() {
         <header className="mb-16 grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <div className="mb-5 flex items-center gap-3">
-              <span className="h-px w-8 bg-[#FF453A]" aria-hidden="true" />
-              <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[#FF453A]">
+              <span className="h-px w-8 bg-[#1a422f]" aria-hidden="true" />
+              <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[#1a422f]">
                 Experience
               </span>
             </div>
@@ -138,7 +155,7 @@ export default function Experience() {
             >
               <div className="lg:col-span-3">
                 <div className="flex items-start gap-4">
-                  <span className="pt-1 text-[10px] font-mono tracking-[0.2em] text-[#FF453A]">
+                  <span className="pt-1 text-[10px] font-mono tracking-[0.2em] text-[#1a422f]">
                     {item.id}
                   </span>
                   <div>
@@ -174,7 +191,7 @@ export default function Experience() {
                 <div className="mt-6 grid gap-x-8 gap-y-4 sm:grid-cols-2">
                   {item.bullets.map((bullet) => (
                     <div key={bullet} className="flex gap-3">
-                      <span className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF453A]" aria-hidden="true" />
+                      <span className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[#1a422f]" aria-hidden="true" />
                       <p className="text-sm leading-6 text-zinc-400">{bullet}</p>
                     </div>
                   ))}
