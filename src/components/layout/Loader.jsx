@@ -43,7 +43,7 @@ const Loader = memo(() => {
               ? { opacity: 0, transition: { duration: 0.3 } }
               : { y: '-100%', transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }
           }
-          className="fixed inset-0 z-[10000] flex flex-col items-center justify-center bg-[#050505] will-change-transform"
+          className="fixed inset-0 z-[10000] flex flex-col items-center justify-center bg-[#02110c] will-change-transform"
         >
           <motion.div
             initial={{ opacity: 0, y: 12 }}
@@ -51,7 +51,7 @@ const Loader = memo(() => {
             exit={{ opacity: 0, y: -12, transition: { duration: 0.3, ease: 'easeOut' } }}
             className="flex flex-col items-center gap-5"
           >
-            <span className="select-none text-[13px] font-bold uppercase tracking-[0.35em] text-white antialiased">
+            <span className="select-none text-[13px] font-bold uppercase tracking-[0.35em] text-[#f3ebd6] antialiased">
               Praveen S.
             </span>
 
@@ -60,7 +60,7 @@ const Loader = memo(() => {
               aria-hidden="true"
             >
               <motion.div
-                className="absolute left-0 top-0 h-full rounded-full bg-[#FF453A]"
+                className="absolute left-0 top-0 h-full rounded-full bg-[#a8b99c]"
                 initial={{ width: '0%' }}
                 animate={{ width: '100%' }}
                 transition={{
