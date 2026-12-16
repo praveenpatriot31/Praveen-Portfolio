@@ -17,7 +17,7 @@ export default function HeroClean() {
       <div className="absolute inset-0 -z-10 opacity-[.10]" style={{backgroundImage:"linear-gradient(rgba(243,235,214,.16) 1px, transparent 1px),linear-gradient(90deg,rgba(243,235,214,.12) 1px,transparent 1px)",backgroundSize:"110px 110px"}}/>
 
       <div className="relative z-20 mx-auto flex h-full max-w-[1800px] flex-col px-6 pb-8 pt-6 sm:px-10 lg:px-[4.5vw]">
-        <header className="flex items-center justify-between">
+        <header className="relative z-30 flex items-center justify-between">
           <a href="#top" className="group flex items-center gap-3" aria-label="Praveen S. Portfolio home">
             <span className="font-serif text-[3.4rem] leading-none text-[#d9b66e] drop-shadow-[0_0_18px_rgba(217,182,110,.22)]">P</span>
             <span className="flex flex-col font-serif text-[1.05rem] leading-tight tracking-[.22em] text-[#f3ebd6]"><span>PRAVEEN S.</span><span className="mt-1 text-[.58rem] tracking-[.52em] text-[#d8c9a3]">PORTFOLIO</span></span>
@@ -42,8 +42,8 @@ export default function HeroClean() {
             <p className="max-w-[330px] font-serif text-[clamp(1.15rem,1.8vw,1.55rem)] leading-[1.35] text-[#f3ebd6]">I craft immersive visual stories, powerful brand identities and digital experiences that engage, inspire and create impact.</p>
           </motion.div>
 
-          <motion.div variants={fade} initial="hidden" animate="show" transition={{delay:.16}} className="mt-8 text-left lg:ml-auto lg:mt-0 lg:w-[390px]">
-            <h1 className="font-serif text-[clamp(2.8rem,5vw,4.8rem)] leading-[.98] tracking-[-.045em] text-[#e4c27d] drop-shadow-[0_3px_24px_rgba(217,182,110,.14)]">PRAVEEN S.</h1>
+          <motion.div variants={fade} initial="hidden" animate="show" transition={{delay:.16}} className="mt-8 text-left lg:ml-auto lg:mt-0 lg:w-[460px]">
+            <h1 className="whitespace-nowrap font-serif text-[clamp(2.8rem,5vw,4.8rem)] leading-[.98] tracking-[-.045em] text-[#e4c27d] drop-shadow-[0_3px_24px_rgba(217,182,110,.14)]">PRAVEEN S.</h1>
             <p className="mt-3 text-[10px] uppercase tracking-[.28em] text-[#f3ebd6]/85 sm:text-xs">ART DIRECTOR &amp; CREATIVE LEAD</p>
             <div className="mb-5 mt-8 h-px w-9 bg-[#d9b66e]"/>
             <div className="grid max-w-[420px] grid-cols-3 divide-x divide-[#d9b66e]/40">
@@ -55,7 +55,7 @@ export default function HeroClean() {
         </div>
 
         <div className="pointer-events-none absolute bottom-[13%] left-1/2 z-10 w-[94%] -translate-x-1/2 text-center sm:bottom-[12%]">
-          <p className="select-none whitespace-nowrap font-serif text-[clamp(4.2rem,16.3vw,15rem)] leading-[.78] tracking-[-.075em] text-transparent [background:linear-gradient(180deg,#f6dda0_0%,#c99b4b_48%,#f0d28b_68%,#8d672e_100%)] bg-clip-text drop-shadow-[0_8px_26px_rgba(0,0,0,.65)]">PORTFOLIO</p>
+          <p className="select-none whitespace-nowrap font-serif text-[clamp(4.2rem,16.3vw,15rem)] leading-[.9] tracking-[-.075em] drop-shadow-[0_8px_26px_rgba(0,0,0,.65)]" style={{backgroundImage:"linear-gradient(180deg,#f6dda0 0%,#c99b4b 48%,#f0d28b 68%,#8d672e 100%)",WebkitBackgroundClip:"text",backgroundClip:"text",WebkitTextFillColor:"transparent"}}>PORTFOLIO</p>
           <div className="mx-auto mt-5 flex max-w-[760px] items-center justify-center gap-4 text-[8px] uppercase tracking-[.34em] text-[#f3ebd6]/90 sm:text-[10px] sm:tracking-[.48em]"><span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#d9b66e]/80"/><span>STRATEGY&nbsp; · &nbsp;DESIGN&nbsp; · &nbsp;PRODUCTION&nbsp; · &nbsp;IMPACT</span><span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#d9b66e]/80"/></div>
         </div>
 
