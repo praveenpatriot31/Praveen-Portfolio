@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #050505;
-  --bg-soft: #0a0a0a;
-  --surface: #101010;
-  --surface-soft: rgba(255, 255, 255, 0.025);
-  --text: #f7f7f5;
-  --text-secondary: #b4b4b8;
-  --text-muted: #77777d;
-  --line: rgba(255, 255, 255, 0.10);
-  --line-soft: rgba(255, 255, 255, 0.06);
-  --accent: #ff453a;
+  --bg: #02110c;
+  --bg-soft: #071b13;
+  --surface: #10271d;
+  --surface-soft: rgba(243, 235, 214, 0.035);
+  --text: #f3ebd6;
+  --text-secondary: #d1cbb9;
+  --text-muted: #a39d8b;
+  --line: rgba(243, 235, 214, 0.14);
+  --line-soft: rgba(243, 235, 214, 0.08);
+  --accent: #1a422f;
   --content-max: 1440px;
   --page-pad: clamp(1.25rem, 4vw, 4rem);
   --section-y: clamp(5rem, 9vw, 8rem);
@@ -40,7 +40,7 @@
 
   ::selection {
     background: var(--accent);
-    color: #fff;
+    color: #f3ebd6;
   }
 
   h1,
@@ -134,8 +134,8 @@
     padding: 0.8rem 1.35rem;
     border: 1px solid transparent;
     border-radius: 9999px;
-    background: #fff;
-    color: #050505;
+    background: #f3ebd6;
+    color: #02110c;
     font-size: 0.8125rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -253,7 +253,7 @@
 
   body {
     min-height: 100vh;
-    background-image: radial-gradient(ellipse at 50% 0%, rgba(255, 69, 58, 0.045), transparent 48rem);
+    background-image: radial-gradient(ellipse at 50% 0%, rgba(26, 66, 47, 0.22), transparent 48rem);
   }
 
   ::-webkit-scrollbar {
@@ -261,17 +261,17 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #080808;
+    background: #02110c;
   }
 
   ::-webkit-scrollbar-thumb {
-    border: 3px solid #080808;
+    border: 3px solid #02110c;
     border-radius: 999px;
-    background: #393939;
+    background: #1a422f;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #ff453a;
+    background: #1a422f;
   }
 
   a:focus-visible,
