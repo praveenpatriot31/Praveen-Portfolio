@@ -185,7 +185,7 @@
 
   .bg-grid {
     background-image:
-      linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+      linear-gradient(rgba(243, 235, 214, 0.025) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
     background-size: 56px 56px;
     background-position: center top;
@@ -243,7 +243,7 @@
 @layer base {
   :root {
     color-scheme: dark;
-    scrollbar-color: #393939 #080808;
+    scrollbar-color: #1a422f #02110c;
     scrollbar-width: thin;
   }
 
@@ -317,5 +317,42 @@
 
   body {
     background-image: none;
+  }
+}
+
+
+/* Shared visual rhythm and motion foundation */
+:root {
+  --portfolio-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--bg);
+}
+
+section[id] {
+  scroll-margin-top: 1.25rem;
+}
+
+a, button {
+  transition-timing-function: var(--portfolio-ease);
+}
+
+::selection {
+  background: #1a422f;
+  color: #f3ebd6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
   }
 }
