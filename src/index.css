@@ -356,3 +356,33 @@ a, button {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Emerald gradient art direction — luminous, layered, restrained */
+:root {
+  --emerald-gradient: linear-gradient(135deg, #02110c 0%, #0b2418 42%, #1a422f 72%, #02110c 100%);
+  --sage-gradient: linear-gradient(110deg, #6f987d 0%, #d6dec8 48%, #a8b99c 100%);
+}
+.gradient-emerald {
+  background: radial-gradient(ellipse at 75% 12%, rgba(168,185,156,.22), transparent 34%),
+              radial-gradient(ellipse at 12% 85%, rgba(26,66,47,.7), transparent 42%),
+              linear-gradient(135deg,#02110c,#0b2418 55%,#02110c);
+}
+.gradient-text {
+  background: var(--sage-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.gradient-panel {
+  background: radial-gradient(ellipse at 80% 15%, rgba(168,185,156,.2), transparent 38%),
+              linear-gradient(140deg,rgba(26,66,47,.75),rgba(7,23,15,.94) 58%,#02110c);
+}
+@keyframes emerald-drift {
+  0%,100% { transform: translate3d(0,0,0) scale(1); }
+  50% { transform: translate3d(0,-12px,0) scale(1.035); }
+}
+.emerald-drift { animation: emerald-drift 12s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .emerald-drift { animation: none; }
+}
