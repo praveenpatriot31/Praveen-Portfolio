@@ -4,12 +4,12 @@
   --bg: #02110c;
   --bg-soft: #071b13;
   --surface: #10271d;
-  --surface-soft: rgba(243, 235, 214, 0.035);
-  --text: #f3ebd6;
-  --text-secondary: #d1cbb9;
-  --text-muted: #a39d8b;
-  --line: rgba(243, 235, 214, 0.14);
-  --line-soft: rgba(243, 235, 214, 0.08);
+  --surface-soft: rgba(242, 240, 232, 0.035);
+  --text: #f2f0e8;
+  --text-secondary: #a8b99c;
+  --text-muted: #a8b99c;
+  --line: rgba(242, 240, 232, 0.14);
+  --line-soft: rgba(242, 240, 232, 0.08);
   --accent: #1a422f;
   --content-max: 1440px;
   --page-pad: clamp(1.25rem, 4vw, 4rem);
@@ -40,7 +40,7 @@
 
   ::selection {
     background: var(--accent);
-    color: #f3ebd6;
+    color: #f2f0e8;
   }
 
   h1,
@@ -134,7 +134,7 @@
     padding: 0.8rem 1.35rem;
     border: 1px solid transparent;
     border-radius: 9999px;
-    background: #f3ebd6;
+    background: #f2f0e8;
     color: #02110c;
     font-size: 0.8125rem;
     font-weight: 700;
@@ -177,7 +177,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(90deg, #fff 0%, #b4b4b8 55%, #55555b 100%);
+    background: linear-gradient(90deg, #f2f0e8 0%, #a8b99c 55%, #6f987d 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -185,7 +185,7 @@
 
   .bg-grid {
     background-image:
-      linear-gradient(rgba(243, 235, 214, 0.025) 1px, transparent 1px),
+      linear-gradient(rgba(242, 240, 232, 0.025) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
     background-size: 56px 56px;
     background-position: center top;
@@ -345,7 +345,7 @@ a, button {
 
 ::selection {
   background: #1a422f;
-  color: #f3ebd6;
+  color: #f2f0e8;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -415,8 +415,8 @@ a, button {
   pointer-events: none;
   opacity: .16;
   background-image:
-    linear-gradient(rgba(243,235,214,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(243,235,214,.025) 1px, transparent 1px);
+    linear-gradient(rgba(242,240,232,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242,240,232,.025) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: linear-gradient(to bottom, black, transparent 82%);
 }
