@@ -20,18 +20,18 @@ export default function About() {
 
         <div className="flex flex-col justify-between gap-12 lg:col-span-7 lg:py-6">
           <div>
-            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.24em] text-[#FF453A]">About me</p>
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.24em] text-[#1a422f]">About me</p>
             <h2 id="about-title" className="max-w-3xl text-5xl font-black uppercase leading-[0.9] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
               A creative mind
               <span className="block text-zinc-500">with a bigger vision.</span>
             </h2>
             <p className="mt-7 max-w-2xl text-base leading-7 text-zinc-300 sm:text-lg">
-              I&apos;m a Creative Visual Designer working across visual design, brand communication, motion, video, VFX compositing and AI-assisted creative production.
+              I&apos;m a Art Director at AVR CINEMAX, working across OTT brand communication, film-awards creative direction and movie digital promotions. My practice spans visual design, motion, video, VFX compositing and AI-assisted creative production.
             </p>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-500 sm:text-base">
               My approach connects strong visual systems with practical production — keeping ideas clear, adaptable and ready for real-world communication.
             </p>
-            <a href="#experience" className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-black transition-colors hover:bg-[#FF453A] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF453A]">
+            <a href="#experience" className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-black transition-colors hover:bg-[#1a422f] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a422f]">
               View experience <ArrowUpRight size={15} aria-hidden="true" />
             </a>
           </div>
@@ -41,7 +41,7 @@ export default function About() {
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {STRENGTHS.map((strength, index) => (
                 <div key={strength} className="flex items-center gap-3 border-b border-white/[0.07] pb-3 text-sm text-zinc-200">
-                  <span className="font-mono text-[10px] text-[#FF453A]">0{index + 1}</span>
+                  <span className="font-mono text-[10px] text-[#1a422f]">0{index + 1}</span>
                   {strength}
                 </div>
               ))}
