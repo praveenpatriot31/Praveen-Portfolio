@@ -9,7 +9,7 @@ const CAPABILITIES = [
 
 export default function ServicesGrid() {
   return (
-    <section id="services" className="w-full border-b border-[#f3ebd6]/10 bg-[#02110c] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-28" aria-labelledby="services-title">
+    <section id="services" className="w-full border-b border-[#f3ebd6]/10 bg-[radial-gradient(ellipse_at_88%_8%,rgba(168,185,156,.12),transparent_34%),linear-gradient(150deg,#02110c,#0b2418_55%,#02110c)] px-5 py-20 text-[#f3ebd6] sm:px-8 md:px-12 lg:px-20 lg:py-28" aria-labelledby="services-title">
       <div className="mx-auto max-w-[1400px]">
         <header className="mb-12 grid gap-7 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8"><p className="mb-4 text-[10px] font-semibold uppercase tracking-[.26em] text-[#a8b99c]">Capabilities</p><h2 id="services-title" className="text-4xl font-semibold leading-[.95] tracking-[-.055em] sm:text-5xl lg:text-7xl">How I contribute<br /><span className="text-[#a8b99c]">to creative teams.</span></h2></div>
